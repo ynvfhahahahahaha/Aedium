@@ -3,7 +3,7 @@ import { Entity, ManyToOne, PrimaryKey, Property } from "@mikro-orm/decorators/l
 import { Article } from "src/article/entities/article.entity";
 import { User } from "src/users/entities/user.entity";
 
-@Entity()
+@Entity({ tableName: 'comments' })
 export class Comment {
   [OptionalProps]?: 'createdAt'// 可选属性，用于创建时间
 

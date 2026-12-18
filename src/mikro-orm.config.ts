@@ -13,11 +13,11 @@ export default defineConfig({
   user: process.env.DB_USER,
   host: process.env.DB_HOST,
   // 会默认开启ssl
-  // driverOptions: {
-  //   ssl: {
-  //     rejectUnauthorized: false,
-  //   },
-  // },
+  driverOptions: {
+    ssl: {
+      rejectUnauthorized: false,
+    },
+  },
   seeder: {
     path: './seeder',
     pathTs: undefined,
